@@ -1,0 +1,7 @@
+{
+  "name": "FifeHouse IT Training Portal",
+  "description": "A booking application for FifeHouse staff to schedule training sessions on Microsoft OS, SharePoint migration, and PSA ticketing systems.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
